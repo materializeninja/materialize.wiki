@@ -1,6 +1,6 @@
 To Materialize a Text Field the following format is required
 
-```
+```javascript
 <div class="material text">
     <label for="default-text-field"><span>Default Text Field</span></label>
     <input type="text" id="default-text-field" name="default-text-field" value="" tabindex="1">
