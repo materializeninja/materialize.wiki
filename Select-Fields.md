@@ -1,6 +1,6 @@
 To Materialize a Select Field the following format is required
 
-```javascript
+```html
 <div class="material select">
     <label for="default-select-field"><span>Default Select Field</span></label>
     <select tabindex="10">
