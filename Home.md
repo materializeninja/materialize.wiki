@@ -6,7 +6,7 @@ To initialize the script Materialize Form
 4. Provide ID of form when newing
 5. Make sure all elements you want Materialized have `tabindex` attribute on them. Without this they will be skipped over and not included in your new Materialize Form
 
-```
+```javascript
 <script src="/Materialize/ninja.js"></script>
 <script src="/Materialize/materialize.js"></script>
 
