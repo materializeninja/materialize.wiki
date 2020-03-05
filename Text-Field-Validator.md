@@ -1,4 +1,4 @@
-Validators process and validate the value of a field. To appy a validator add the data-validator attribute to the material tag supplying the validation method you would like to apply.
+Validators process and validate the value of a field. To apply a validator add the data-validator attribute to the material tag supplying the validation method you would like to apply.
 
 ```html
 <material text data-validator="integer">
