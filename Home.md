@@ -32,5 +32,5 @@ To initialize the script Materialize Form
 ```
 
 **Field References**
-1.  [[Text Fields|Text Fields]]
-2.  [[Select Fields|Select Fields]]
+1.  [[Text Field|Text Field]]
+2.  [[Select Field|Select Field]]
