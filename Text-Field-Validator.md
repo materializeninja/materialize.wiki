@@ -7,5 +7,5 @@ Validators process and validate the value of a field. To apply a validator add t
 </material>
 ```
 
-**Validator Options**
+## Validator Options ##
 * [[Integer|Text-Field-Validator-Integer]]
