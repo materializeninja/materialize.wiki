@@ -12,6 +12,6 @@ To Materialize a Select Field the following format is required
 ```
 
 **Important**
-1. Wrap the element in a div providing the "material" and "text" classes
+1. Wrap the element in a "material" element providing a "select" attribute
 2. Place the label tag before the input tag
 3. Notice the span within the label tag.
